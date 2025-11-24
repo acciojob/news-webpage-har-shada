@@ -1,1 +1,48 @@
 /*  your css code here. If applicable */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(to right, #011e29, #023a50);
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-size: 28px;
+}
+
+.container {
+  width: 80%;
+  margin: 30px auto;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  flex: 1;
+  text-align: center;
+}
+
+.latest, .pictorial {
+  width: 25%;
+}
+
+.main {
+  width: 50%;
+}
+
+.pictorial img {
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+
+
