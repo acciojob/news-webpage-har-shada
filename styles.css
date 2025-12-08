@@ -24,7 +24,7 @@ body {
 /* Latest News Section */
 .latest-news {
     width: 150px;
-	height:140px;
+	height:100px;
 	font-size:0.8rem;
 	text-align:center;
     background-color: white;
@@ -39,9 +39,9 @@ body {
 }
 /* Main Article Section */
 .main-article {
-    width: 300px;
+    width: 319px;
 	text-align:center;
-	height:200px;
+	height:180px;
     background-color: white;
     padding: 20px;
     border-radius: 10px;
